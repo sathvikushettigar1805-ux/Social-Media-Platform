@@ -34,8 +34,4 @@ Open:
 http://localhost:3000
 ```
 
-## Project
-
-Developed as part of a **CodeAlpha Internship Project**.
-
 **Author:** Sathvik U Shettigar
