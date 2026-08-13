@@ -1,37 +1,34 @@
 # SocialConnect
 
-A simple full-stack social media platform built with **HTML, CSS, JavaScript, Node.js, Express.js, and MongoDB**.
+A simple social media web application built as part of my CodeAlpha internship project.
 
 ## Features
 
-* User registration and login
-* User profiles
-* Edit profile and profile picture
-* Create and delete posts
-* Like and unlike posts
-* Add comments
-* Follow and unfollow users
-* Search users
-* Notifications
-* Responsive mobile-friendly UI
+- User registration and login
+- User profiles
+- Create and delete posts
+- Like and comment on posts
+- Follow and unfollow users
+- Search for users
+- Notifications
+- Edit profile and profile picture
+- Followers and following lists
+- Responsive mobile-friendly design
 
-## Tech Stack
+## Technologies Used
 
-* **Frontend:** HTML, CSS, JavaScript
-* **Backend:** Node.js, Express.js
-* **Database:** MongoDB, Mongoose
+- HTML
+- CSS
+- JavaScript
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
 
-## Run Locally
+## Live Demo
 
-```bash
-npm install
-node server.js
-```
+https://social-media-platform-r36g.onrender.com
 
-Open:
+## GitHub
 
-```text
-http://localhost:3000
-```
-
-**Author:** Sathvik U Shettigar
+https://github.com/sathvikushettigar1805-ux/Social-Media-Platform
