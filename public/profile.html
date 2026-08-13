@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Profile - SocialConnect</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- ==========================
+         NAVBAR
+    ========================== -->
+
+    <nav class="navbar">
+
+        <div class="navbar-brand">
+
+            <a href="index.html">
+                SocialConnect
+            </a>
+
+        </div>
+
+
+        <div class="navbar-links">
+
+            <a
+                href="index.html"
+                class="nav-link"
+            >
+                🏠 Home
+            </a>
+
+
+            <button
+                id="logoutBtn"
+                class="logout-btn"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- ==========================
+         PROFILE
+    ========================== -->
+
+    <main class="profile-container">
+
+
+        <section class="profile-card">
+
+
+            <!-- PROFILE PICTURE -->
+
+            <div class="profile-picture">
+    <img
+        id="profileImage"
+        src=""
+        alt="Profile Picture"
+    >
+</div>
+
+
+            <h1 id="profileName">
+                Loading...
+            </h1>
+
+
+            <p id="profileEmail"></p>
+
+
+            <p id="profileBio"></p>
+
+
+
+            <!-- ==========================
+                 SUCCESS POPUP
+            ========================== -->
+
+            <div
+                id="successPopup"
+                class="success-popup"
+            >
+
+                <div class="success-popup-content">
+
+
+                    <div class="success-icon">
+                        ✓
+                    </div>
+
+
+                    <h3>
+                        Profile Updated!
+                    </h3>
+
+
+                    <p>
+                        Profile updated successfully.
+                    </p>
+
+
+                    <button
+                        id="successPopupOk"
+                        type="button"
+                    >
+                        OK
+                    </button>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ==========================
+                 FOLLOW BUTTON
+            ========================== -->
+
+            <button
+                id="followBtn"
+                class="follow-btn"
+            >
+                Follow
+            </button>
+
+
+
+            <!-- ==========================
+                 EDIT PROFILE BUTTON
+            ========================== -->
+
+            <button
+                id="editProfileBtn"
+                class="edit-profile-btn"
+                type="button"
+            >
+                ✏️ Edit Profile
+            </button>
+
+
+
+            <!-- ==========================
+                 EDIT PROFILE FORM
+            ========================== -->
+
+            <div
+                id="editProfileForm"
+                class="edit-profile-form"
+            >
+
+
+                <h3>
+                    Edit Profile
+                </h3>
+
+
+
+                <!-- PROFILE PICTURE -->
+
+                <div class="form-group">
+
+                    <label for="editProfilePicture">
+                        Profile Picture
+                    </label>
+
+
+                    <input
+                        type="file"
+                        id="editProfilePicture"
+                        accept="image/*"
+                    >
+
+                </div>
+
+
+
+                <!-- NAME -->
+
+                <div class="form-group">
+
+                    <label for="editName">
+                        Name
+                    </label>
+
+
+                    <input
+                        type="text"
+                        id="editName"
+                        placeholder="Enter your name"
+                    >
+
+                </div>
+
+
+
+                <!-- BIO -->
+
+                <div class="form-group">
+
+                    <label for="editBio">
+                        Bio
+                    </label>
+
+
+                    <textarea
+                        id="editBio"
+                        placeholder="Tell something about yourself..."
+                        rows="4"
+                    ></textarea>
+
+                </div>
+
+
+
+                <!-- BUTTONS -->
+
+                <div class="edit-profile-actions">
+
+
+                    <button
+                        id="saveProfileBtn"
+                        class="save-profile-btn"
+                        type="button"
+                    >
+                        Save Changes
+                    </button>
+
+
+                    <button
+                        id="cancelEditBtn"
+                        class="cancel-edit-btn"
+                        type="button"
+                    >
+                        Cancel
+                    </button>
+
+
+                </div>
+
+
+
+                <p id="editProfileMessage"></p>
+
+
+            </div>
+
+<!-- ==========================
+     PROFILE STATS
+========================== -->
+
+<div class="profile-stats">
+
+    <div>
+        <strong id="postCount">
+            0
+        </strong>
+
+        <span>
+            Posts
+        </span>
+    </div>
+
+
+    <div
+        id="followersStat"
+        class="clickable-stat"
+    >
+        <strong id="followersCount">
+            0
+        </strong>
+
+        <span>
+            Followers
+        </span>
+    </div>
+
+
+    <div
+        id="followingStat"
+        class="clickable-stat"
+    >
+        <strong id="followingCount">
+            0
+        </strong>
+
+        <span>
+            Following
+        </span>
+    </div>
+
+</div>
+
+
+<!-- IMPORTANT: CLOSE PROFILE CARD HERE -->
+
+</section>
+
+
+<!-- ==========================
+     PROFILE POSTS
+========================== -->
+
+<section class="profile-posts">
+
+    <h2>
+        My Posts
+    </h2>
+
+    <div id="profilePosts">
+        Loading posts...
+    </div>
+
+</section>
+
+
+<!-- ==========================
+     FOLLOWERS / FOLLOWING POPUP
+========================== -->
+
+<div
+    id="usersPopup"
+    class="users-popup"
+>
+
+    <div class="users-popup-box">
+
+        <button
+            id="usersPopupClose"
+            class="users-popup-close"
+            type="button"
+        >
+            ×
+        </button>
+
+        <h2 id="usersPopupTitle">
+            Users
+        </h2>
+
+        <div id="usersList">
+            Loading...
+        </div>
+
+    </div>
+
+</div>
+
+
+</main>
+
+
+<!-- PROFILE JAVASCRIPT -->
+
+<script src="js/profile.js"></script>
+
+</body>
+
+</html>

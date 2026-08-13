@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Notifications - SocialConnect</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- ==========================
+         NAVBAR
+    ========================== -->
+
+    <nav class="navbar">
+
+        <div class="navbar-brand">
+
+            <a href="index.html">
+                SocialConnect
+            </a>
+
+        </div>
+
+        <div class="navbar-links">
+
+            <a
+                href="index.html"
+                class="nav-link"
+            >
+                🏠 Home
+            </a>
+
+            <a
+                href="profile.html"
+                class="nav-link"
+            >
+                👤 Profile
+            </a>
+
+            <button
+                id="logoutBtn"
+                class="logout-btn"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ==========================
+         NOTIFICATIONS
+    ========================== -->
+
+    <main class="notifications-container">
+
+        <div class="notifications-header">
+
+            <h1>
+                🔔 Notifications
+            </h1>
+
+            <button
+                id="markAllReadBtn"
+                class="mark-all-read-btn"
+            >
+                Mark all as read
+            </button>
+
+        </div>
+
+
+        <div id="notificationsList">
+
+            <p class="loading-message">
+                Loading notifications...
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <script src="js/notifications.js"></script>
+
+</body>
+
+</html>

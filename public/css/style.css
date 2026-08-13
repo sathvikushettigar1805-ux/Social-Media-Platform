@@ -1,0 +1,1725 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    min-height: 100vh;
+}
+
+.auth-container {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.auth-box {
+    width: 100%;
+    max-width: 420px;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}
+
+.auth-box h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 6px;
+
+    font-size: 15px;
+}
+
+.form-group input:focus {
+    outline: none;
+
+    border-color: #4f46e5;
+}
+
+button {
+    width: 100%;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #4f46e5;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4338ca;
+}
+
+#message {
+    text-align: center;
+
+    margin-top: 15px;
+}
+
+.success {
+    color: green;
+}
+
+.error {
+    color: red;
+}
+
+.switch-auth {
+    text-align: center;
+
+    margin-top: 20px;
+
+    color: #666;
+}
+
+.switch-auth a {
+    color: #4f46e5;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+.navbar {
+    background: white;
+
+    padding: 15px 30px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar h2 {
+    color: #4f46e5;
+}
+
+.nav-links {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+
+    color: #333;
+
+    font-weight: bold;
+}
+
+.navbar button {
+    width: auto;
+
+    padding: 8px 15px;
+}
+
+
+/* ==========================
+   FEED
+========================== */
+
+.feed-container {
+    width: 100%;
+
+    max-width: 700px;
+
+    margin: 30px auto;
+
+    padding: 0 20px;
+}
+
+
+/* ==========================
+   CREATE POST
+========================== */
+
+.create-post {
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+
+    margin-bottom: 30px;
+}
+
+.create-post h2 {
+    margin-bottom: 15px;
+}
+
+.create-post textarea {
+    width: 100%;
+
+    min-height: 120px;
+
+    padding: 12px;
+
+    resize: vertical;
+
+    border: 1px solid #ccc;
+
+    border-radius: 6px;
+
+    font-size: 15px;
+
+    margin-bottom: 12px;
+}
+
+.create-post textarea:focus {
+    outline: none;
+
+    border-color: #4f46e5;
+}
+
+
+/* ==========================
+   POSTS
+========================== */
+
+.feed-title {
+    margin-bottom: 15px;
+}
+
+.post-card {
+    background: white;
+
+    padding: 20px;
+
+    margin-bottom: 15px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.post-header {
+    margin-bottom: 15px;
+}
+
+.post-content {
+    font-size: 16px;
+
+    line-height: 1.5;
+
+    margin-bottom: 15px;
+}
+
+.post-footer {
+    display: flex;
+
+    gap: 20px;
+
+    color: #666;
+
+    border-top: 1px solid #eee;
+
+    padding-top: 12px;
+}
+
+.like-btn {
+    width: auto;
+
+    padding: 6px 12px;
+
+    background: transparent;
+
+    color: #555;
+
+    border: none;
+
+    cursor: pointer;
+
+    font-size: 15px;
+}
+
+.like-btn:hover {
+    background: #f5f5f5;
+
+    border-radius: 6px;
+}
+
+/* ==========================
+   COMMENTS
+========================== */
+
+.comments-section {
+    margin-top: 15px;
+
+    border-top: 1px solid #eee;
+
+    padding-top: 15px;
+}
+
+.comments-list {
+    margin-bottom: 15px;
+}
+
+.comment {
+    background: #f7f7f7;
+
+    padding: 8px 12px;
+
+    border-radius: 6px;
+
+    margin-bottom: 8px;
+
+    display: flex;
+
+    gap: 8px;
+}
+
+.comment span {
+    color: #555;
+}
+
+.no-comments {
+    color: #888;
+
+    font-size: 14px;
+}
+
+.comment-form {
+    display: flex;
+
+    gap: 8px;
+}
+
+.comment-input {
+    flex: 1;
+
+    padding: 9px 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+}
+
+.comment-input:focus {
+    outline: none;
+
+    border-color: #4f46e5;
+}
+
+.comment-btn {
+    width: auto;
+
+    padding: 9px 14px;
+
+    white-space: nowrap;
+}
+
+/* ==========================
+   PROFILE
+========================== */
+
+.profile-container {
+    max-width: 800px;
+
+    margin: 30px auto;
+
+    padding: 20px;
+}
+
+.profile-card {
+    background: white;
+
+    padding: 30px;
+
+    text-align: center;
+
+    border-radius: 12px;
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+
+    margin-bottom: 25px;
+}
+
+.profile-picture {
+    width: 90px;
+
+    height: 90px;
+
+    margin: 0 auto 15px;
+
+    border-radius: 50%;
+
+    background: #f1f1f1;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 40px;
+}
+
+.profile-card h1 {
+    margin-bottom: 8px;
+}
+
+.profile-card p {
+    color: #666;
+
+    margin: 5px 0;
+}
+
+.profile-stats {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 45px;
+
+    margin-top: 25px;
+}
+
+.profile-stats div {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 4px;
+
+    min-width: 80px;
+}
+
+.profile-stats strong {
+    font-size: 22px;
+
+    color: #333;
+}
+
+.profile-stats span {
+    color: #777;
+
+    font-size: 14px;
+}
+
+.profile-posts h2 {
+    margin-bottom: 15px;
+}
+
+/* ==========================
+   NAVIGATION
+========================== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 30px;
+
+    background: white;
+
+    border-bottom: 1px solid #e5e5e5;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 100;
+}
+
+
+/* ==========================
+   SOCIALCONNECT LOGO
+========================== */
+
+.navbar-brand a {
+    text-decoration: none;
+
+    font-size: 26px;
+
+    font-weight: bold;
+
+    color: #4f46e5;
+}
+
+
+/* ==========================
+   NAVIGATION LINKS
+========================== */
+
+.navbar-links {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+/* Profile / Home */
+
+.nav-link {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-decoration: none;
+
+    color: #4f46e5;
+
+    background: #eeecff;
+
+    padding: 9px 15px;
+
+    border-radius: 7px;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    transition: 0.2s;
+}
+
+
+/* Hover effect */
+
+.nav-link:hover {
+    background: #e3e0ff;
+
+    color: #4338ca;
+}
+
+
+/* ==========================
+   LOGOUT BUTTON
+========================== */
+
+.logout-btn {
+    width: auto;
+
+    padding: 9px 16px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    background: #4f46e5;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    transition: 0.2s;
+}
+
+
+.logout-btn:hover {
+    background: #4338ca;
+}
+
+/* ==========================
+   FOLLOW BUTTON
+========================== */
+
+.follow-btn {
+    display: none;
+
+    margin-top: 15px;
+
+    padding: 9px 22px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    background: #4f46e5;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.follow-btn:hover {
+    background: #4338ca;
+}
+
+.follow-btn.following {
+    background: #eeecff;
+
+    color: #4f46e5;
+
+    border: 1px solid #ddd9ff;
+}
+
+.follow-btn.following:hover {
+    background: #e3e0ff;
+}
+
+/* ==========================
+   USER SEARCH
+========================== */
+
+.search-container {
+    position: relative;
+
+    max-width: 600px;
+
+    margin: 20px auto;
+}
+
+#userSearch {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 12px 15px;
+
+    border: 1px solid #ddd9ff;
+
+    border-radius: 8px;
+
+    outline: none;
+
+    font-size: 15px;
+
+    background: white;
+}
+
+#userSearch:focus {
+    border-color: #4f46e5;
+}
+
+
+/* Search results */
+
+.search-results {
+    position: absolute;
+
+    top: 100%;
+
+    left: 0;
+
+    right: 0;
+
+    background: white;
+
+    border: 1px solid #e5e5e5;
+
+    border-radius: 8px;
+
+    margin-top: 5px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+    overflow: hidden;
+
+    z-index: 200;
+}
+
+
+/* Individual user */
+
+.search-user {
+    display: flex;
+
+    flex-direction: column;
+
+    padding: 12px 15px;
+
+    cursor: pointer;
+
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.search-user:last-child {
+    border-bottom: none;
+}
+
+.search-user:hover {
+    background: #f5f3ff;
+}
+
+.search-user strong {
+    color: #4f46e5;
+
+    font-size: 15px;
+}
+
+.search-user span {
+    color: #777;
+
+    font-size: 13px;
+
+    margin-top: 3px;
+}
+
+/* ==========================
+   EDIT PROFILE
+========================== */
+
+.edit-profile-btn {
+    margin-top: 15px;
+    margin-left: 8px;
+
+    padding: 9px 18px;
+
+    border: 1px solid #ddd9ff;
+
+    border-radius: 7px;
+
+    background: #f5f3ff;
+
+    color: #4f46e5;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.edit-profile-btn:hover {
+    background: #ebe8ff;
+}
+
+
+.edit-profile-form {
+    display: none;
+
+    max-width: 500px;
+
+    margin: 25px auto;
+
+    padding: 22px;
+
+    background: white;
+
+    border: 1px solid #e5e5e5;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.edit-profile-form h3 {
+    margin-top: 0;
+
+    color: #333;
+}
+
+
+.edit-profile-form label {
+    display: block;
+
+    margin-top: 15px;
+
+    margin-bottom: 6px;
+
+    font-weight: 500;
+}
+
+
+.edit-profile-form input,
+.edit-profile-form textarea {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 10px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 7px;
+
+    font-size: 14px;
+
+    outline: none;
+}
+
+.edit-profile-form input:focus,
+.edit-profile-form textarea:focus {
+    border-color: #4f46e5;
+}
+
+
+.edit-profile-actions {
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 18px;
+}
+
+
+.save-profile-btn {
+    padding: 9px 18px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    background: #4f46e5;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+.save-profile-btn:hover {
+    background: #4338ca;
+}
+
+
+.cancel-edit-btn {
+    padding: 9px 18px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 7px;
+
+    background: white;
+
+    color: #555;
+
+    cursor: pointer;
+}
+
+.cancel-edit-btn:hover {
+    background: #f5f5f5;
+}
+
+
+#editProfileMessage {
+    margin-top: 12px;
+
+    font-size: 14px;
+}
+
+/* Profile update success message */
+
+#profileUpdateMessage {
+    display: none;
+
+    margin: 15px auto;
+
+    padding: 10px 16px;
+
+    width: fit-content;
+
+    border-radius: 7px;
+
+    background: #ecfdf5;
+
+    color: #15803d;
+
+    border: 1px solid #bbf7d0;
+
+    font-size: 14px;
+
+    font-weight: 500;
+}
+
+/* ==========================
+   SUCCESS POPUP
+========================== */
+
+.success-popup {
+    display: none;
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.45);
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+}
+
+
+.success-popup-content {
+    width: 350px;
+
+    padding: 30px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+
+.success-icon {
+    width: 55px;
+    height: 55px;
+
+    margin: 0 auto 15px;
+
+    border-radius: 50%;
+
+    background: #4f46e5;
+
+    color: white;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    font-size: 28px;
+
+    font-weight: bold;
+}
+
+
+.success-popup-content h3 {
+    margin: 10px 0 8px;
+
+    font-size: 21px;
+
+    color: #222;
+}
+
+
+.success-popup-content p {
+    margin-bottom: 22px;
+
+    color: #666;
+
+    font-size: 15px;
+}
+
+
+#successPopupOk {
+    width: 100%;
+
+    padding: 10px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    background: #4f46e5;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+}
+
+
+#successPopupOk:hover {
+    background: #4338ca;
+}
+
+/* ==========================
+   DELETE POST BUTTON
+========================== */
+
+.delete-btn {
+    background: #f3f0ff;
+    color: #4f46e5;
+    border: 1px solid #ddd6fe;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-left: auto;
+    width: auto;
+}
+
+.delete-btn:hover {
+    background: #e9e5ff;
+}
+
+/* ==========================
+   DELETE CONFIRMATION POPUP
+========================== */
+
+.delete-popup {
+    display: none;
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.45);
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+}
+
+
+/* Popup box */
+
+.delete-popup-box {
+
+    width: 380px;
+
+    background: white;
+
+    border-radius: 14px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.2);
+
+}
+
+
+/* Icon */
+
+.delete-popup-icon {
+
+    font-size: 40px;
+
+    margin-bottom: 10px;
+}
+
+
+/* Heading */
+
+.delete-popup-box h2 {
+
+    margin: 5px 0 10px;
+
+    color: #222;
+
+}
+
+
+/* Message */
+
+.delete-popup-box p {
+
+    color: #666;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* Buttons */
+
+.delete-popup-buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 12px;
+
+}
+
+
+/* Cancel */
+
+.delete-cancel-btn {
+
+    background: #f1f1f1;
+
+    color: #333;
+
+    border: none;
+
+    padding: 10px 22px;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+}
+
+
+.delete-cancel-btn:hover {
+
+    background: #e5e5e5;
+
+}
+
+
+/* Delete */
+
+.delete-confirm-btn {
+
+    background: #4f46e5;
+
+    color: white;
+
+    border: none;
+
+    padding: 10px 22px;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+}
+
+
+.delete-confirm-btn:hover {
+
+    background: #4338ca;
+
+}
+
+/* ==========================
+   DELETE POPUP
+========================== */
+
+.delete-popup {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.45);
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    z-index: 9999;
+}
+
+
+/* Popup box */
+
+.delete-popup-box {
+
+    background: white;
+
+    width: 90%;
+    max-width: 420px;
+
+    padding: 28px;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.25);
+
+    text-align: center;
+}
+
+
+/* Heading */
+
+.delete-popup-box h3 {
+
+    margin-top: 0;
+
+    margin-bottom: 10px;
+
+    font-size: 22px;
+
+}
+
+
+/* Message */
+
+.delete-popup-box p {
+
+    margin-bottom: 25px;
+
+    color: #555;
+
+    font-size: 16px;
+
+}
+
+
+/* Buttons container */
+
+.delete-popup-buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 12px;
+
+}
+
+
+/* Delete button */
+
+.delete-confirm-btn {
+
+    background: #e53935;
+
+    color: white;
+
+    border: none;
+
+    padding: 10px 22px;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+}
+
+
+/* Delete hover */
+
+.delete-confirm-btn:hover {
+
+    background: #c62828;
+
+}
+
+
+/* Cancel button */
+
+.delete-cancel-btn {
+
+    background: #eeeeee;
+
+    color: #333;
+
+    border: none;
+
+    padding: 10px 22px;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+}
+
+
+/* Cancel hover */
+
+.delete-cancel-btn:hover {
+
+    background: #dddddd;
+
+}
+
+.profile-picture {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    background: #eef4ff;
+}
+
+.profile-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ==========================
+   POST PROFILE PICTURE
+========================== */
+
+.post-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.post-profile-picture {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #e5e7eb;
+}
+
+/* ==========================
+   FOLLOWERS / FOLLOWING POPUP
+========================== */
+
+.users-popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.55);
+
+    align-items: center;
+    justify-content: center;
+
+    z-index: 9999;
+}
+
+.users-popup-box {
+    width: 90%;
+    max-width: 450px;
+    max-height: 80vh;
+
+    background: white;
+    border-radius: 16px;
+
+    padding: 25px;
+
+    position: relative;
+
+    overflow-y: auto;
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+}
+
+.users-popup-box h2 {
+    text-align: center;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+.users-popup-close {
+    position: absolute;
+
+    top: 10px;
+    right: 15px;
+
+    width: 35px;
+    height: 35px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: transparent;
+
+    font-size: 25px;
+
+    cursor: pointer;
+}
+
+.users-popup-close:hover {
+    background: #f0f0f0;
+}
+
+.popup-user {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+}
+
+.popup-user:hover {
+    background: #f5f5f5;
+}
+
+.popup-user-picture {
+    width: 50px;
+    height: 50px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    background: #eee;
+}
+
+.popup-user-info {
+    display: flex;
+    flex-direction: column;
+
+    gap: 4px;
+}
+
+.popup-user-info strong {
+    font-size: 16px;
+}
+
+.popup-user-info span {
+    color: #666;
+    font-size: 14px;
+}
+
+.clickable-stat {
+    cursor: pointer;
+}
+
+.clickable-stat:hover {
+    opacity: 0.7;
+}
+
+/* ==========================
+   PROFILE PAGE UI POLISH
+========================== */
+
+.profile-card {
+    padding: 35px 30px;
+    border-radius: 16px;
+    transition: 0.2s ease;
+}
+
+.profile-card:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.10);
+}
+
+/* Profile name */
+
+.profile-card h1 {
+    font-size: 28px;
+    color: #222;
+    margin-bottom: 6px;
+}
+
+/* Email */
+
+#profileEmail {
+    font-size: 14px;
+    color: #777;
+}
+
+/* Bio */
+
+#profileBio {
+    max-width: 500px;
+    margin: 10px auto;
+    line-height: 1.5;
+    color: #555;
+}
+
+
+/* ==========================
+   PROFILE STATS POLISH
+========================== */
+
+.profile-stats {
+    margin: 30px auto 5px;
+    padding-top: 22px;
+
+    border-top: 1px solid #eee;
+
+    display: flex;
+    justify-content: center;
+    gap: 0;
+
+    max-width: 500px;
+}
+
+.profile-stats div {
+    min-width: 120px;
+    padding: 5px 20px;
+
+    text-align: center;
+
+    border-right: 1px solid #eee;
+}
+
+.profile-stats div:last-child {
+    border-right: none;
+}
+
+.profile-stats strong {
+    display: block;
+
+    font-size: 24px;
+    font-weight: 700;
+
+    color: #222;
+}
+
+.profile-stats span {
+    display: block;
+
+    margin-top: 4px;
+
+    font-size: 14px;
+    color: #777;
+}
+
+
+/* Clickable stats */
+
+.clickable-stat {
+    cursor: pointer;
+
+    border-radius: 8px;
+
+    transition: 0.2s ease;
+}
+
+.clickable-stat:hover {
+    background: #f5f3ff;
+    opacity: 1;
+}
+
+.clickable-stat:hover strong {
+    color: #4f46e5;
+}
+
+
+/* ==========================
+   FOLLOW BUTTON POLISH
+========================== */
+
+.follow-btn {
+    min-width: 130px;
+
+    margin-top: 18px;
+
+    padding: 10px 24px;
+
+    border-radius: 8px;
+
+    font-weight: 600;
+
+    transition: all 0.2s ease;
+}
+
+.follow-btn:not(.following):hover {
+    transform: translateY(-1px);
+}
+
+.follow-btn.following {
+    background: white;
+
+    border: 1px solid #4f46e5;
+
+    color: #4f46e5;
+}
+
+.follow-btn.following:hover {
+    background: #f5f3ff;
+}
+
+
+/* ==========================
+   EDIT PROFILE BUTTON
+========================== */
+
+.edit-profile-btn {
+    min-width: 130px;
+
+    margin-top: 18px;
+
+    font-weight: 600;
+}
+
+
+/* ==========================
+   PROFILE POSTS
+========================== */
+
+.profile-posts {
+    margin-top: 25px;
+}
+
+.profile-posts h2 {
+    font-size: 21px;
+
+    margin-bottom: 15px;
+
+    color: #222;
+}
+
+
+/* ==========================
+   MOBILE PROFILE
+========================== */
+
+@media (max-width: 600px) {
+
+    .profile-container {
+        margin: 15px auto;
+        padding: 12px;
+    }
+
+    .profile-card {
+        padding: 28px 18px;
+    }
+
+    .profile-card h1 {
+        font-size: 24px;
+    }
+
+    .profile-picture {
+        width: 100px;
+        height: 100px;
+    }
+
+    .profile-stats {
+        width: 100%;
+    }
+
+    .profile-stats div {
+        min-width: 0;
+        flex: 1;
+        padding: 5px 8px;
+    }
+
+    .profile-stats strong {
+        font-size: 20px;
+    }
+
+    .profile-stats span {
+        font-size: 12px;
+    }
+
+    .follow-btn,
+    .edit-profile-btn {
+        width: auto;
+    }
+
+}
+
+/* ==========================
+   FINAL NAVBAR POLISH
+========================== */
+
+.navbar-brand a {
+    transition: 0.2s ease;
+}
+
+.navbar-brand a:hover {
+    opacity: 0.8;
+}
+
+.nav-link,
+.logout-btn {
+    transition: all 0.2s ease;
+}
+
+.nav-link:hover,
+.logout-btn:hover {
+    transform: translateY(-1px);
+}
+
+
+/* ==========================
+   MOBILE NAVBAR
+========================== */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 12px 15px;
+    }
+
+    .navbar-brand a {
+        font-size: 21px;
+    }
+
+    .navbar-links {
+        gap: 6px;
+    }
+
+    .nav-link {
+        padding: 8px 9px;
+        font-size: 13px;
+    }
+
+    .logout-btn {
+        padding: 8px 10px;
+        font-size: 13px;
+    }
+
+}
