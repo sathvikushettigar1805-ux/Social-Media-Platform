@@ -1723,3 +1723,164 @@ button:hover {
     }
 
 }
+
+/* ========================================
+   NOTIFICATIONS PAGE
+======================================== */
+
+.notifications-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* ========================================
+   NOTIFICATION HEADER
+======================================== */
+
+.notifications-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 28px;
+    margin-bottom: 25px;
+}
+
+.notifications-header h1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    font-size: 32px;
+    color: #222;
+    white-space: nowrap;
+}
+
+.mark-all-read-btn {
+    background: #4f46e5;
+    color: white;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+.mark-all-read-btn:hover {
+    background: #4338ca;
+    transform: translateY(-1px);
+}
+
+.mark-all-read-btn:hover {
+    background: #4338ca;
+}
+
+.notification-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.notification-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.notification-item.unread {
+    background: #eef2ff;
+    border-left: 4px solid #4f46e5;
+}
+
+.notification-icon {
+    font-size: 28px;
+    min-width: 40px;
+    text-align: center;
+}
+
+.notification-content {
+    flex: 1;
+}
+
+.notification-content strong {
+    display: block;
+    font-size: 17px;
+    margin-bottom: 5px;
+    color: #222;
+}
+
+.notification-content p {
+    margin: 0 0 6px;
+    color: #555;
+    font-size: 15px;
+}
+
+.notification-content small {
+    color: #888;
+    font-size: 13px;
+}
+
+.loading-message {
+    text-align: center;
+    padding: 40px;
+    color: #777;
+}
+
+.no-notifications {
+    text-align: center;
+    background: white;
+    border-radius: 12px;
+    padding: 50px 20px;
+    border: 1px solid #e5e7eb;
+}
+
+.no-notifications-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.no-notifications h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.no-notifications p {
+    color: #777;
+    max-width: 500px;
+    margin: auto;
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+
+    .notifications-header {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .notifications-header h1 {
+        font-size: 25px;
+        gap: 6px;
+    }
+
+    .mark-all-read-btn {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+}
